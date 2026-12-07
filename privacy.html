@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>プライバシーポリシー｜なっとく日本史</title>
+<meta name="description" content="なっとく日本史とその姉妹チャンネル、および運営者専用の投稿ツール「nattoku-upload」のプライバシーポリシー。">
+<link rel="canonical" href="https://nattoku-nihonshi.github.io/privacy.html">
 <link rel="icon" href="logo.png">
 <style>
 :root{--bg:#16213a;--fg:#f3ede0;--accent:#e0603f;--muted:#b9bfd0}
@@ -11,45 +13,62 @@
 body{background:var(--bg);color:var(--fg);font-family:"Yu Gothic","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.9}
 .wrap{max-width:760px;margin:0 auto;padding:48px 16px}
 h1{font-size:30px} h2{margin-top:32px;font-size:20px;border-left:6px solid var(--accent);padding-left:12px}
-p,ul{margin-top:10px} ul{margin-left:1.2em}
-a{color:#ffd23f} .date{color:var(--muted);font-size:14px}
+p,ul{margin-top:10px} ul{margin-left:1.2em} li{margin-top:4px}
+a{color:#ffd23f} .date{color:var(--muted);font-size:14px} code{font-size:14px;color:var(--muted)}
+.en{margin-top:48px;padding-top:24px;border-top:1px solid #3a4566}
 </style>
 </head>
 <body><div class="wrap">
 <h1>プライバシーポリシー</h1>
-<p class="date">制定日：2026年11月27日</p>
+<p class="date">制定日：2026年11月27日 ／ 改定日：2026年12月7日</p>
 
-<p>このページは、YouTubeチャンネル「なっとく日本史【歴史解説】」（以下「当チャンネル」）と、当チャンネルの運営者が動画の投稿に使うアプリケーション「nattoku-upload」（以下「本アプリ」）における、情報の取り扱いを定めるものです。</p>
+<p>このページは、次のYouTubeチャンネル（以下「当チャンネル」）と、当チャンネルの運営者が動画の投稿・管理に使うアプリケーション「nattoku-upload」（以下「本アプリ」）における、情報の取り扱いを定めるものです。</p>
+<ul>
+<li>なっとく日本史【歴史解説】</li>
+<li>なっとく世界史【歴史解説】</li>
+<li>なっとく近現代史【歴史解説】</li>
+<li>Japan Unpuzzled</li>
+<li>Wonders Unpuzzled</li>
+</ul>
 
 <h2>1. 本アプリの目的</h2>
-<p>本アプリは、当チャンネルの運営者が自分で制作した動画を、自分のYouTubeチャンネルへアップロードするためだけに使う、運営者専用のツールです。一般の方に向けて提供するものではありません。</p>
+<p>本アプリは、当チャンネルの運営者が、自分で制作した動画を自分のYouTubeチャンネルへ投稿し、管理するためだけに使う運営者専用のツールです。一般の方に向けて提供・公開するものではなく、運営者以外のGoogleアカウントでログインして使うことはありません。</p>
 
-<h2>2. 利用するGoogleユーザーデータ</h2>
-<p>本アプリは、YouTube Data API を通じて次の権限を使います。</p>
+<h2>2. 利用するGoogleユーザーデータと目的</h2>
+<p>本アプリは、運営者自身のGoogleアカウントについてのみ、次の権限を使います。</p>
 <ul>
-<li>YouTube動画の管理（youtube.upload）：動画とサムネイル画像をアップロードするため</li>
-<li>YouTubeアカウントの表示（youtube.readonly）：アップロード先が当チャンネルであることを確認するため</li>
+<li>YouTube動画のアップロード（<code>youtube.upload</code>）：制作した動画を当チャンネルへ予約投稿するため</li>
+<li>YouTubeアカウントの表示（<code>youtube.readonly</code>）：投稿先が当チャンネルであること、投稿済みの動画と公開予定日時を確認するため</li>
+<li>YouTubeアカウントの管理（<code>youtube</code>、<code>youtube.force-ssl</code>）：当チャンネルの動画のサムネイル・字幕・説明文・公開予定日時の設定、再生リストへの追加、当チャンネル名義のコメントの投稿のため</li>
+<li>YouTubeアナリティクスの表示（<code>yt-analytics.readonly</code>）：当チャンネルの動画の再生回数・視聴時間などの集計を、制作の改善に使うため</li>
+<li>Gmailでのメール送信（<code>gmail.send</code>）とメールアドレスの表示（<code>userinfo.email</code>）：上記の集計と投稿結果の報告を、運営者自身のメールアドレスあてに送るため</li>
 </ul>
-<p>これ以外のGoogleユーザーデータ（メール、連絡先、ほかの動画の視聴履歴など）にはアクセスしません。</p>
+<p>これ以外のGoogleユーザーデータ（受信メール、連絡先、視聴履歴など）にはアクセスしません。他人のチャンネルや動画を操作することもありません。</p>
 
 <h2>3. 保存と共有</h2>
 <ul>
-<li>認証情報（アクセストークン）は、運営者のパソコン内にのみ保存します。外部のサーバーには送信・保存しません。</li>
+<li>認証情報（アクセストークン）と、取得した集計データは、運営者のパソコン内にのみ保存します。運営者以外が使うサーバーには送信・保存しません。</li>
 <li>取得したデータを第三者に販売・共有・譲渡することはありません。広告目的や、AI・機械学習モデルの学習に使うこともありません。</li>
 <li>本アプリによるGoogle APIから受け取った情報の使用および他のアプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>（限定使用の要件を含む）に従います。</li>
+<li>本アプリへの権限を取り消した場合は、YouTube APIから取得して保存していたデータを削除します。</li>
 </ul>
 
 <h2>4. 権限の取り消し</h2>
-<p>本アプリに与えた権限は、<a href="https://myaccount.google.com/permissions">Googleアカウントのサードパーティ製アプリの管理ページ</a>からいつでも取り消せます。</p>
+<p>本アプリに与えた権限は、<a href="https://myaccount.google.com/permissions">Googleアカウントのサードパーティ製アプリの管理ページ</a>からいつでも取り消せます。また、<a href="https://security.google.com/settings/security/permissions">Googleのセキュリティ設定ページ</a>からも取り消せます。</p>
 
 <h2>5. 当チャンネルの視聴者の方へ</h2>
-<p>当チャンネルは、視聴者の方の個人情報を独自に集めていません。YouTube上での視聴・コメントなどの情報は、<a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a>に従ってYouTubeが取り扱います。</p>
+<p>当チャンネルとこのホームページは、視聴者の方の個人情報を独自に集めていません。このホームページにはアクセス解析や広告のためのCookieを置いていません。動画の埋め込みには、プライバシー強化モード（youtube-nocookie.com）を使っています。YouTube上での視聴・コメントなどの情報は、<a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a>に従ってYouTubeが取り扱います。</p>
 
 <h2>6. YouTube利用規約</h2>
-<p>本アプリはYouTube APIサービスを利用しています。<a href="https://www.youtube.com/t/terms">YouTube利用規約</a>が適用されます。</p>
+<p>本アプリはYouTube APIサービスを利用しています。本アプリの利用には<a href="https://www.youtube.com/t/terms">YouTube利用規約</a>が適用されます。</p>
 
 <h2>7. お問い合わせ・改定</h2>
 <p>お問い合わせは、<a href="https://www.youtube.com/@nattoku_nihonshi">当チャンネル</a>の動画のコメント欄からお寄せください。本ポリシーを改定する場合は、このページでお知らせします。</p>
+
+<div class="en">
+<h2>Privacy Policy (English summary)</h2>
+<p>"nattoku-upload" is a private tool used only by the operator of the YouTube channels listed above to upload and manage the operator's own videos. It is not offered to the public. It accesses only the operator's own Google account, using these scopes: <code>youtube.upload</code>, <code>youtube.readonly</code>, <code>youtube</code>, <code>youtube.force-ssl</code> (uploads, thumbnails, captions, descriptions, schedules, playlists, and comments on the operator's own channels), <code>yt-analytics.readonly</code> (the operator's own channel statistics), and <code>gmail.send</code> / <code>userinfo.email</code> (sending reports to the operator's own address). Tokens and data are stored only on the operator's computer, are never sold or shared with third parties, and are not used for advertising or AI/ML training. The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. This app uses YouTube API Services; by using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at <a href="https://security.google.com/settings/security/permissions">Google security settings</a>.</p>
+</div>
 
 <p style="margin-top:40px"><a href="index.html">← トップへ戻る</a></p>
 </div></body>
